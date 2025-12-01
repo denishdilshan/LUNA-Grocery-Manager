@@ -1,0 +1,168 @@
+{
+    "pantry": [
+        {
+            "item": "Apple Juice",
+            "quantity": 2.0,
+            "unit": "L",
+            "expiry": "2025-12-03",
+            "purchase_date": "2025-11-27"
+        },
+        {
+            "item": "Corn",
+            "quantity": 5.0,
+            "unit": "kg",
+            "expiry": "2025-11-29",
+            "purchase_date": "2025-11-27"
+        },
+        {
+            "item": "Ice cream",
+            "quantity": 4.0,
+            "unit": "L",
+            "expiry": "2025-11-27",
+            "purchase_date": "2025-11-27"
+        },
+        {
+            "item": "Freez Meat",
+            "quantity": 4.0,
+            "unit": "kg",
+            "expiry": "2025-11-27",
+            "purchase_date": "2025-11-27"
+        },
+        {
+            "item": "Red rice",
+            "quantity": 1.0,
+            "unit": "kg",
+            "expiry": "2025-12-08",
+            "purchase_date": "2025-11-28"
+        },
+        {
+            "item": "Red rice",
+            "quantity": 1.0,
+            "unit": "kg",
+            "expiry": "2025-12-01",
+            "purchase_date": "2025-11-28"
+        },
+        {
+            "item": "Veg oil",
+            "quantity": 2.0,
+            "unit": "L",
+            "expiry": "2025-12-24",
+            "purchase_date": "2025-11-28"
+        },
+        {
+            "item": "Milk toffee",
+            "quantity": 1.0,
+            "unit": "box",
+            "expiry": "2025-11-30",
+            "purchase_date": "2025-11-28"
+        }
+    ],
+    "purchase_logs": {
+        "soda": [
+            "2025-11-26",
+            "2025-11-26",
+            "2025-11-26",
+            "2025-11-26",
+            "2025-11-26",
+            "2025-11-26",
+            "2025-11-26",
+            "2025-11-26"
+        ],
+        "rice": [
+            "2025-11-26",
+            "2025-11-26",
+            "2025-11-26",
+            "2025-11-26",
+            "2025-11-26",
+            "2025-11-26"
+        ],
+        "sugar": [
+            "2025-11-26",
+            "2025-11-26",
+            "2025-11-26",
+            "2025-11-26",
+            "2025-11-27"
+        ],
+        "brown rice": [
+            "2025-11-26",
+            "2025-11-26",
+            "2025-11-26"
+        ],
+        "bun": [
+            "2025-11-26"
+        ],
+        "pizza": [
+            "2025-11-26"
+        ],
+        "sausage": [
+            "2025-11-26"
+        ],
+        "lean turkey sausage": [
+            "2025-11-26"
+        ],
+        "popcorn or roasted chickpeas": [
+            "2025-11-26"
+        ],
+        "bread": [
+            "2025-11-26",
+            "2025-11-28",
+            "2025-11-28",
+            "2025-11-28"
+        ],
+        "white rice": [
+            "2025-11-26"
+        ],
+        "sparkling water": [
+            "2025-11-26"
+        ],
+        "butter": [
+            "2025-11-26"
+        ],
+        "ice cream": [
+            "2025-11-26",
+            "2025-11-27"
+        ],
+        "chocolate": [
+            "2025-11-27"
+        ],
+        "apple juice": [
+            "2025-11-27"
+        ],
+        "cake": [
+            "2025-11-27"
+        ],
+        "corn": [
+            "2025-11-27"
+        ],
+        "freez meat": [
+            "2025-11-27"
+        ],
+        "vegetable oil": [
+            "2025-11-27"
+        ],
+        "red rice": [
+            "2025-11-28",
+            "2025-11-28"
+        ],
+        "veg oil": [
+            "2025-11-28"
+        ],
+        "milk toffee": [
+            "2025-11-28"
+        ]
+    },
+    "dismissed_suggestions": [
+        "soda",
+        "butter",
+        "rice",
+        "brown rice",
+        "bun",
+        "pizza",
+        "sausage",
+        "lean turkey sausage",
+        "popcorn or roasted chickpeas",
+        "white rice",
+        "sparkling water",
+        "bread"
+    ]
+}
